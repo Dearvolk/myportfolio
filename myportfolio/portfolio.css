@@ -1,0 +1,379 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Alfa Slab One", serif;
+}
+#container{
+    width: 40%;
+    height: 40vh;
+    position: relative;
+    
+}
+.marquee-container {
+    width: 100%;
+    background-color: rgb(22, 13, 205); /* Matches your nav color */
+    color: white;
+    overflow: hidden; /* Hides the text when it goes off-screen */
+    padding: 10px 0;
+    white-space: nowrap; /* Keeps everything in one line */
+}
+
+.marquee-text {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Smooch Sans", sans-serif;
+    text-transform: uppercase;
+    animation: scrollText 15s linear infinite; /* Adjust '15s' for speed */
+}
+
+/* The logic to move the text */
+@keyframes scrollText {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 1px;animation: lightSpeedInRight; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 2s; /* don't forget to set a duration! */
+  
+   
+}
+
+.logo{
+    width: 180px;
+
+}
+.list-items{
+    list-style: none;
+    display: inline;
+    margin: 5px 3px  ;
+    padding: 15px;
+
+}
+.links{
+    text-decoration: none;
+    font-weight: 600;
+    color: rgb(27, 13, 219);
+}
+
+.links:hover {
+    text-decoration:none;
+    color: rgb(20, 113, 244);
+    display: inline-block; /* Essential for transform to work on <a> tags */
+    transform: scale(2.2);  /* Magnifies the link to 120% of its size */
+    transition: transform 0.3s ease; /* Makes the growth look smooth, not jerky */
+}
+ 
+.home-content{
+    margin: 0% 50px 1%;
+} 
+#user-name {
+  display: inline-block;
+  margin: 0 0.5rem;
+
+  animation: lightSpeedInLeft; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 2s; /* don't forget to set a duration! */
+  font-size: 50px;
+    margin-bottom: 0px;
+     font-family: "Pacifico", cursive;
+}
+#userdetails{
+    display: inline-block;
+  margin: 0 0.5rem;
+
+  animation: lightSpeedInRight; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 2s; /* don't forget to set a duration! */
+   font-family: "Smooch Sans", sans-serif;
+    line-height: 1.2;
+    font-weight: 600;
+    color:darkblue;
+    
+    
+
+}
+#userdetails:hover{
+     text-decoration:none;
+    color: rgb(31, 17, 132);
+    display: inline-block; /* Essential for transform to work on <a> tags */
+    transform: scale(1.2);  /* Magnifies the link to 120% of its size */
+    transition: transform 0.3s ease; /* Makes the growth look smooth, not jerky */
+}
+
+#lname{
+     font-family: "Pacifico", cursive;
+     color: blue;
+}
+#l2name{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: slateblue;
+}
+#download{
+    text-decoration: none;
+    background-color: rgb(57, 71, 255);
+    color: white;
+    display: inline-block;
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 50px;
+    animation: zoomInDown; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 2s; /* don't forget to set a duration! */; /* referring directly to the animation's @keyframe declaration */
+  display: flex;
+  justify-content: center;
+
+}
+#download2{
+    text-decoration: none;
+    background-color: rgb(57, 71, 255);
+    color: white;
+    display: inline-block;
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 50px;
+    animation: zoomInUp; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 1s; /* don't forget to set a duration! */; /* referring directly to the animation's @keyframe declaration */
+  display: flex;
+  justify-content: center;
+
+}
+.home-img{
+    width: 45%;
+    height:75% ;
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+
+}
+.home-img .img-box{
+    width:35vw;
+    height: 35vw;
+    background: rgb(8, 7, 10);
+    border-radius: 50%;
+    padding: 5px;
+}
+
+
+.img-item {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: rgb(64, 36, 249);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+#boy{
+    position: absolute;
+    width: 85%;
+    object-fit: cover;
+    border-radius: 50%;
+
+}
+
+.group1{
+    position: absolute;
+    height: 100%;
+    bottom: 0px;
+    left: 50%;
+    transform: translate(-50%);
+    transition: bottom 2s,left 1s ;
+}
+
+.home-img:hover #boy{
+    left: 40px;
+
+}
+#about{
+    margin: 15% 8% 0px 8%
+}
+.sectionHead{
+    text-align: center;
+}
+.mainHead{
+    font-size: 30px;
+    color: rgb(57, 71, 255);
+     animation: zoomInUp; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 1s; /* don't forget to set a duration! */; /* referring directly to the animation's @keyframe declaration */
+  display: flex;
+  justify-content: center;
+}
+.subhead{
+    color: green;
+    font-size: 20px;
+}
+.aboutBody{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    gap: 50px;
+    align-items: center ;
+}
+.boy2{
+    width: 100%;
+}
+.aboutContent{
+    font-size: 20px;
+    text-align: justify;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(34, 34, 226);
+    animation: zoomInRight;
+    animation-duration: 1s;
+    
+    
+}
+.informations{
+    margin-top: 1rem;
+animation: zoomInRight;
+    animation-duration: 2s;
+}
+.infoBox{
+  margin-bottom: 10px;
+     
+}   
+.infoBox span{
+  margin-left: 1rem;
+     
+}   
+#skill{
+    margin: 12% 12% 0% 12%;
+}
+.skillcontent{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    gap: 2rem;
+    margin-top: 20px;
+}
+.skillImage{
+    animation: rotateIn;
+    animation-duration: 2s;
+
+}
+.bars{
+    display: flex;
+   justify-content: space-between;
+   position: relative; 
+   padding: 1rem 0px;
+}
+.barHead,.barPercent{
+    font-weight: 500;
+    font-size: 1.3rem;
+
+}
+.baseBar{
+    width: 100%;
+    height: 0.5rem;
+    background-color: black;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+    animation: zoomInLeft;
+    animation-duration: 3s;
+}
+.htmlBar{
+    background-color: green;
+    width: 90%;
+    
+}
+.cssBar{
+    background-color: blue;
+    width: 90%;
+}
+.javaBar{
+    background-color: slateblue;
+    width: 90%;
+}
+.reactBar{
+    background-color: rebeccapurple;
+    width: 90%;
+}
+.mySkill{
+    width: 80%;
+
+}
+#contact{
+    margin: 13% 8% 0px 8%;
+}
+.iconCollection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+    animation: flipInX;
+    animation-duration: 3s;
+}
+.icon{
+    width: 100px;
+    height: 100px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.brands{
+    color: black;
+    font-size: 3rem;
+
+}
+.icon:hover{
+    background-image: linear-gradient(to bottom right,green,blue,violet);
+}
+.icon:hover .brands{
+    color: white;
+    animation: rotate 3s;
+}
+@keyframes rotate{
+    0%{
+        transform: rotate(30deg);
+    }
+    20%{
+        transform: rotate(-30deg);
+    }
+    40%{
+        transform: rotate(30deg);
+    }
+    60%{
+        transform: rotate(-30deg);
+    }
+    80%{
+        transform: rotate(30deg);
+    }
+    100%{
+        transform: rotate(-30deg);
+
+    }
+
+}
+#copyright{
+    text-align:center;
+    font: weight 600;
+
+}
+.upArrow{
+    float: right;
+    margin: -30px 20px 40px 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 10px;
+
+}
+::-webkit-scrollbar-track{
+    background-color: black;
+}
+::-webkit-scrollbar-thumb{
+    background-color: aqua;
+    border-radius: 10px;
+}
